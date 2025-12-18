@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">Portfolio App</string>
+
+    <!-- Navigation Bar -->
+    <string name="skills_title">My Skills</string>
+
+
+    <!-- Home Screen -->
+    <string name="profile_picture">Profile picture</string>
+    <string name="title_name">Sheann Roxas</string>
+    <string name="title_role">Programmer</string>
+    <string name="about_me_title">About Me</string>
+    <string name="about_me_body">Hello! I am 20 years old and live in Caloocan City. I value the connection I have with God Jehovah. I am willing to learn new things and use them to be of help to others. I face challenges through trial and error, learning from my mistakes.</string>
+    <string name="goals_title">Goals</string>
+    <string name="goals_body">My goals in life is be able to serve Jehovah God full-time. To graduate and be a Systems Analyst. To be able to provide and support for my parents. Lastly, To travel and explore different places.</string>
+    <string name="motivations_title">Motivations</string>
+    <string name="motivations_body">I am motivated to always learn something new and apply them to myself. The feeling of a challenge and knowing that I can always improve keeps me going. Doing something that helps people in different ways makes me want to do more.</string>
+    <string name="frustrations_title">Frustrations</string>
+    <string name="frustrations_body">My frustrations are when things not going as planned. Giving my best yet it feels not enough. Things I should’ve done yet failed to do so. If I have let down people. Lastly, procrastinating and being unproductive</string>
+    <string name="education_title">Educational Background</string>
+    <string name="highereduc_title">Higher Education</string>
+    <string name="nufv_pic">NUFV picture</string>
+    <string name="nufvpic_title">National University Fairview</string>
+    <string name="education_body1">I am currently a second-year IT student at NU Fairview, gaining hands-on experience in programming, software development, and core computing concepts. Through projects and collaborative coursework, I’m steadily developing my technical skills. I’m building a strong foundation that will help me specialize further in the field.</string>
+    <string name="secondaryeduc_title">Secondary Education</string>
+    <string name="himc_pic">HIMC picture</string>
+    <string name="himcpic_title">Holy Infant Montessori Center</string>
+    <string name="education_body2">I completed all my basic education at Holy Infant Montessori Center, from elementary up to Senior High School under the GAS strand. Studying in one school for many years helped me grow academically and personally in a stable and supportive environment. The school strengthened my communication skills, discipline, and teamwork, and it also played a big role in shaping my early interest in technology.</string>
+
+    <string name="skills_body">The following skills represent my current strengths and areas of expertise. I continue to refine these abilities as I grow academically and professionally.</string>
+    <string name="python_title">Novice Python Developer</string>
+    <string name="python_body">I have foundational experience with Python, focusing on problem-solving, basic automation, and building simple programs as I continue to expand my understanding.</string>
+    <string name="java_title">Novice Java Developer</string>
+    <string name="java_body">I have introductory knowledge of Java, including object-oriented programming principles, and I’m steadily improving through hands-on exercises and academic projects.</string>
+    <string name="database_title">Novice Database Developer</string>
+    <string name="database_body">I have basic experience working with databases, including creating tables, writing simple queries, and understanding core concepts like relationships and data organization as I continue to build my skills.</string>
+    <string name="outsystem_title">Novice OutSystems Developer</string>
+    <string name="outsystem_body">I’m familiar with using OutSystems to design and develop basic low-code applications, applying logic and workflow concepts to create simple functional solutions.</string>
+    <string name="canva_title">Canva and Presentation Designer</string>
+    <string name="canva_body">I can create clean and visually engaging presentations using Canva, ensuring layouts, colors, and content are clear, organized, and audience-friendly.</string>
+    <string name="av_title">Audio Video Technician</string>
+    <string name="av_body">I have hands-on experience setting up, operating, and troubleshooting basic audio-video equipment, supporting events and ensuring smooth technical execution.</string>
+
+</resources>

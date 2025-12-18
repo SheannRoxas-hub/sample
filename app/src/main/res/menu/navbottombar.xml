@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/home_icon"
+        android:title="@string/about_me_title"
+        android:icon="@drawable/aboutme_icon"/>
+
+    <item
+        android:id="@+id/skills_icon"
+        android:title="@string/skills_title"
+        android:icon="@drawable/skills_icon"/>
+
+</menu>
